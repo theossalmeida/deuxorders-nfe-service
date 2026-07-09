@@ -1,0 +1,33 @@
+# Claude
+.claude
+
+# Environment
+.env
+.env.*
+
+# .NET build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.DotSettings.user
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Certificates — NEVER commit private keys or certs
+*.pfx
+*.p12
+*.pem
+*.cer
+*.key
+
+# .NET user secrets (stored in user profile, not the repo)
+secrets.json

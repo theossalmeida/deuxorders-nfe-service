@@ -1,6 +1,23 @@
 @DeuxNFe_HostAddress = http://localhost:5111
 
-GET {{DeuxNFe_HostAddress}}/weatherforecast/
-Accept: application/json
+POST {{DeuxNFe_HostAddress}}/api/v1/emitir-nfce
+Content-Type: application/json
+
+{
+  "pedidoId": "ORDER-001",
+  "nfNumero": 1,
+  "valorTotal": 29.90,
+  "formaPagamento": 17,
+  "itens": [
+    {
+      "codigo": "001",
+      "descricao": "Produto Teste",
+      "quantidade": 1,
+      "precoUnitario": 29.90,
+      "ncm": "00000000",
+      "unidade": "UN"
+    }
+  ]
+}
 
 ###
